@@ -1,4 +1,4 @@
-# NØLL SQUAD HR Management System 🚀
+# HR Management System 🚀
 
 [![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat&logo=dotnet&logoColor=white)](#)
 [![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)](#)
@@ -32,4 +32,13 @@ To run this project on your local machine:
 5. Hit `F5` to build and launch in IIS Express.
 
 ---
-*Developed by Ossama & The NØLL SQUAD Team.*
+
+## Contributors
+
+- *[Ahmed Reda](https://github.com/AhmedReda61)*
+- *[Abdelrahman Osama](https://github.com/abdelrahman-osama578)*
+- *[Abdelrahman Elzeiny](https://github.com/a141d)*
+- *[Ahmed Lotfy](https://github.com/ahmedlotfyhassanienelsamahy-hue)*
+- *[Mohannad Tamer](https://github.com/Mohannad-Tamer77)*
+
+
