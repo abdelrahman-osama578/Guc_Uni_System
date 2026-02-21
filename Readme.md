@@ -1,115 +1,35 @@
-## University HR Management System
+# NØLL SQUAD HR Management System 🚀
 
-### Overview
+[![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat&logo=dotnet&logoColor=white)](#)
+[![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)](#)
+[![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)](#)
 
-The **University HR Management System** is a full-stack web application designed to streamline and automate the complex administrative workflows of a university environment. It serves as a centralized platform for managing employee records, attendance, payroll, leave requests, and performance evaluations.
+A comprehensive, cloud-hosted HR Management Dashboard developed as a software engineering project for the German University in Cairo (GUC). This system provides a robust administrative interface for managing organizational data, employees, and internal routing.
 
-The system features **role-based access control** with distinct dashboards for Admins, HR Personnel, and Academic Staff (Lecturers, Teaching Assistants, Deans, etc.), ensuring secure and efficient data management across all departments.
+🔗 **[View Live Demo Here](http://hr-uni.somee.com)** *(Note: Hosted on a free tier IIS server. Initial load times may be slightly delayed as the server wakes up.)*
 
----
+## 🛠️ Tech Stack & Architecture
+* **Backend:** C#, ASP.NET Core 8.0 (MVC Architecture)
+* **Frontend:** Razor Pages (`.cshtml`), HTML5, CSS3, Bootstrap
+* **Database:** Microsoft SQL Server
+* **Hosting/Deployment:** IIS (Internet Information Services) via Somee Cloud
 
-## Key Features
+## 💡 Key Technical Highlights & Deployment
+This project was built to transition from a local development environment to a live, production-grade cloud server. Key engineering achievements include:
 
-### 🔐 Role-Based Access Control
+* **Production Deployment:** Successfully published and deployed compiled `.dll` assemblies and static assets to a remote Windows Server IIS environment.
+* **Configuration Management:** Overrode local database connection strings with production credentials using modified `appsettings.json` and custom `web.config` environments.
+* **Server State Management:** Handled live production updates by utilizing `app_offline.htm` to gracefully sever active IIS file-locks, allowing for seamless zero-downtime deployments.
+* **Security & Verification:** Managed domain reputation by verifying site ownership through HTML tag injection via Google Search Console, successfully clearing false-positive browser security flags.
+* **Custom Routing & Error Handling:** Implemented custom MVC middleware to gracefully handle 404/500 errors (e.g., custom "Signal Lost" pages) and safely intercept automated web crawlers.
 
-- **Secure Authentication**: Custom logic validates credentials against SQL Server records, distinguishing between HR and Academic staff.
-- **Dynamic Dashboards**: The UI adapts automatically based on the user's role (Admin, HR, Academic, Dean, President).
-
-### 🛠️ Admin Module
-
-- **System Management**: Initialize daily attendance records and add official holidays.
-- **Data Oversight**: View comprehensive lists of all employees, track active vs. resigned status, and view rejected leaves.
-- **Maintenance**: Automated cleaning of resigned employee deductions and updating of document statuses.
-
-### 💼 HR Module
-
-- **Payroll Automation**: Generate monthly payrolls with automatic calculations for base salary, bonuses (overtime), and deductions.
-- **Leave Management**: Final approval authority for annual, accidental, and unpaid leaves based on strict balance and policy checks.
-- **Deduction Handling**: Automatic calculation and application of penalties for missing hours or days.
-
-### 🎓 Academic Module
-
-- **Self-Service Portal**: View personal attendance, payroll history, and performance reports.
-- **Leave Applications**: Apply for annual, medical, accidental, or compensation leaves with automatic replacement checks.
-- **Management Functions**: Deans and Presidents can approve leave requests and submit performance evaluations for their department members.
+## ⚙️ Running Locally
+To run this project on your local machine:
+1. Clone the repository: `git clone https://github.com/abdelrahman-osama578/Guc_Uni_System.git`
+2. Open the solution file (`.sln`) in Visual Studio 2022.
+3. Update the `appsettings.Development.json` with your local SQL Server instance credentials.
+4. Run the Entity Framework migrations (if applicable) or execute the `seed_data.sql` script to populate the local database.
+5. Hit `F5` to build and launch in IIS Express.
 
 ---
-
-## Tech Stack
-
-### Backend
-
-- **Framework**: ASP.NET Core 8.0 (Razor Pages)
-- **Database**: Microsoft SQL Server
-- **ORM**: Entity Framework Core (Database-First approach)
-- **Architecture**: Service-based architecture with Separation of Concerns (SoC)
-
-### Frontend
-
-- **Framework**: Bootstrap 5 (Responsive Design)
-- **Styling**: Custom CSS overrides for modern UI components
-- **Interactive Elements**: Bootstrap Modals, Accordions, and Tabs for organized data presentation
-
-### Database Logic
-
-- **Stored Procedures**: 40+ complex procedures handling business logic (e.g., `Submit_annual`, `Add_Payroll`, `HR_approval_comp`).
-- **Functions**: Custom scalar and table-valued functions for calculating salaries, overtime bonuses, and retrieving status reports.
-- **Triggers & Views**: Automated data consistency checks and read-optimized views for dashboards.
-
----
-
-## Installation & Setup
-
-### Prerequisites
-
-- Visual Studio 2022 (with ASP.NET and web development workload)
-- Microsoft SQL Server
-- .NET 8.0 SDK
-
-### Steps
-
-#### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YourUsername/University-HR-System.git
-```
-
-#### 2. Database Setup
-
-- Open SQL Server Management Studio (SSMS).
-- Run the provided `Script.sql` script to create the database, tables, and stored procedures.
-- Insert initial dummy data (Employees, Departments, Roles) to test the system.
-
-#### 3. Configure Connection
-
-Open `appsettings.json` in the project root and update the connection string:
-
-```json
-"ConnectionStrings": {
-  "MyDbConnection": "Server=YOUR_SERVER_NAME;Database=University_HR_ManagementSystem;Trusted_Connection=True;"
-}
-```
-
-#### 4. Run the Application
-
-- Open the solution file (`.sln`) in Visual Studio.
-- Press **F5** or click the **Green Play** button to build and launch the server.
-- The browser will open to the Home Page.
-
----
-
-## Usage Guide
-
-- **Login**: Use the hardcoded Admin credentials (`admin / admin123`) or a valid Employee ID/Password from your database.
-- **Navigation**: Use the top navigation bar to switch between the Home page, All Data Viewer, and your specific Dashboard.
-- **All Data Viewer**: A utility page available to verify database content directly from the UI without opening SSMS.
-
----
-
-## Contributors
-
-- [Ahmed Reda](https://github.com/AhmedReda61)
-- [Abdelrahman Osama](https://github.com/abdelrahman-osama578)
-- [Abdelrahman Elzeiny](https://github.com/a141d)
-- [Ahmed Lotfy](https://github.com/ahmedlotfyhassanienelsamahy-hue)
-- [Mohannad Tamer](https://github.com/Mohannad-Tamer77)
+*Developed by Ossama & The NØLL SQUAD Team.*
